@@ -20,7 +20,7 @@ Creado por **Ariel**, estudiante de Ingeniería de Software.
 ### 📌 Estado del Proyecto
 
 ✅ **Finalizado.** Proyecto entregado como asignación académica.
-🔗 **Versión Web:** [Pegar aquí el enlace de Itch.io]
+🔗 **Versión Web:** https://arcero.itch.io/taller-scripting-visual-y-tradicional-nave
 
 ---
 
